@@ -1,4 +1,4 @@
-# Workday Extend (workday-extend)
+# Workday Extend
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,209 +66,250 @@
 
 Workday Extend is a platform that enables developers to build custom applications that integrate seamlessly with Workday. It provides APIs, development tools, and a runtime environment for creating tailored solutions that extend Workday's core functionality.
 
-**APIs.json:** [https://www.workday.com/en-us/products/platform-product-extensions/app-development.html](https://www.workday.com/en-us/products/platform-product-extensions/app-development.html)
+**Areas:** Automation · Custom Applications · Enterprise · Extensions · HCM · Integration · Orchestration · Platform-as-a-Service
 
-## Scope
+## Workday Extend on APIs.io
 
-- **Type:** Index
+Everything profiled for Workday Extend is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/workday-extend/](https://apis.io/providers/workday-extend/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (16)
 
-- Automation
-- Custom Applications
-- Enterprise
-- Extensions
-- HCM
-- Human Capital Management
-- Integration
-- Orchestration
-- PaaS
+- [Workday Orchestrate Insights API](https://apis.io/apis/workday-extend/workday-orchestrate-insights-api/) — API for accessing orchestration execution data and monitoring information. Provides insights into orchestration performance, run history, and operational…
+- [Workday Illuminate AI API](https://apis.io/apis/workday-extend/workday-illuminate-ai-api/) — AI-powered APIs within Workday Illuminate that provide skills and sentiment analysis, document intelligence, natural language WQL queries, and machine…
+- [Workday Extend App Configurations API](https://apis.io/apis/workday-extend/workday-extend-app-configurations-api/) — Operations for managing application configuration settings and environment-specific parameters.
+- [Workday Extend App Deployments API](https://apis.io/apis/workday-extend/workday-extend-app-deployments-api/) — Operations for deploying and managing Extend application instances within a tenant.
+- [Workday Extend App Versions API](https://apis.io/apis/workday-extend/workday-extend-app-versions-api/) — Operations for managing application versions and release lifecycle.
+- [Workday Extend Apps API](https://apis.io/apis/workday-extend/workday-extend-apps-api/) — Operations for managing Extend applications including registration, deployment, and configuration.
+- [Workday Extend Custom Object Definitions API](https://apis.io/apis/workday-extend/workday-extend-custom-object-definitions-api/) — Operations for defining and managing custom object types including their schemas, attributes, and relationships to standard Workday objects.
+- [Workday Extend Custom Object Fields API](https://apis.io/apis/workday-extend/workday-extend-custom-object-fields-api/) — Operations for managing the fields and attributes defined within custom object schemas.
+- [Workday Extend Custom Object Instances API](https://apis.io/apis/workday-extend/workday-extend-custom-object-instances-api/) — Operations for creating, reading, updating, and deleting custom object data instances attached to Workday business objects.
+- [Workday Extend Graph Query API](https://apis.io/apis/workday-extend/workday-extend-graph-query-api/) — Operations for querying Workday business objects using the Graph API. Supports flexible field selection and relationship traversal.
+- [Workday Extend Orchestration Executions API](https://apis.io/apis/workday-extend/workday-extend-orchestration-executions-api/) — Operations for triggering orchestration runs, monitoring execution status, and retrieving execution results.
+- [Workday Extend Orchestration Steps API](https://apis.io/apis/workday-extend/workday-extend-orchestration-steps-api/) — Operations for managing individual steps within an orchestration flow, including connectors, transformations, and conditions.
+- [Workday Extend Orchestration Triggers API](https://apis.io/apis/workday-extend/workday-extend-orchestration-triggers-api/) — Operations for configuring orchestration triggers including event-based, scheduled, and API-triggered orchestrations.
+- [Workday Extend Orchestrations API](https://apis.io/apis/workday-extend/workday-extend-orchestrations-api/) — Operations for managing orchestration definitions including creation, configuration, versioning, and lifecycle management.
+- [Workday Extend Schema Introspection API](https://apis.io/apis/workday-extend/workday-extend-schema-introspection-api/) — Operations for discovering available business objects, their fields, relationships, and query capabilities through the Graph API.
+- [Workday Extend WQL Query API](https://apis.io/apis/workday-extend/workday-extend-wql-query-api/) — Operations for executing Workday Query Language (WQL) queries against the Workday data model. WQL provides SQL-like syntax for complex data retrieval across…
 
-## Timestamps
+### Published properties
 
-- **Created:** Thu Mar 13 2025 20:00:00 GMT-0400 (Eastern Daylight Time)
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Arazzo workflows (12)
 
-### Workday Extend REST API
+Multi-step workflows that chain operations into a business task.
 
-RESTful APIs for building and managing Workday Extend applications, including orchestrations, integrations, and custom objects.
+- [Workday Extend Update Application Configuration](https://apis.io/arazzos/workday-extend/workday-extend-app-configuration-update-workflow/)
+- [Workday Extend Cancel a Running Orchestration Execution](https://apis.io/arazzos/workday-extend/workday-extend-cancel-running-execution-workflow/)
+- [Workday Extend Create and Activate Orchestration](https://apis.io/arazzos/workday-extend/workday-extend-create-and-activate-orchestration-workflow/)
+- [Workday Extend Define a Custom Object With Fields](https://apis.io/arazzos/workday-extend/workday-extend-define-custom-object-with-fields-workflow/)
+- [Workday Extend Discover Schema and Run a Graph Query](https://apis.io/arazzos/workday-extend/workday-extend-discover-schema-and-query-workflow/)
+- [Workday Extend Inspect an Orchestration](https://apis.io/arazzos/workday-extend/workday-extend-inspect-orchestration-workflow/)
+- [Workday Extend Launch Orchestration and Poll Execution](https://apis.io/arazzos/workday-extend/workday-extend-launch-orchestration-and-poll-workflow/)
+- [Workday Extend Publish a New Application Version](https://apis.io/arazzos/workday-extend/workday-extend-publish-app-version-workflow/)
+- [Workday Extend Register and Deploy Application](https://apis.io/arazzos/workday-extend/workday-extend-register-and-deploy-app-workflow/)
+- [Workday Extend Safely Update an Orchestration](https://apis.io/arazzos/workday-extend/workday-extend-safe-update-orchestration-workflow/)
+- [Workday Extend Upsert Worker Custom Object Data](https://apis.io/arazzos/workday-extend/workday-extend-upsert-worker-custom-object-workflow/)
+- [Workday Extend WQL Query Into a Worker Custom Object](https://apis.io/arazzos/workday-extend/workday-extend-wql-query-to-worker-custom-object-workflow/)
 
-- **Human URL:** [https://doc.workday.com/extend/](https://doc.workday.com/extend/)
-- **Base URL:** `https://api.workday.com/extend/v1`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Custom Applications
-- Extensions
-- Integration
-- Orchestrations
+- [Workday Extend Agentic Access](https://apis.io/agentic-access/workday-extend/workday-extend-agentic-access/)
 
-#### Properties
+#### JSON Schema (35)
 
-- [Documentation](https://doc.workday.com/extend/)
-- [OpenAPI](https://api.workday.com/extend/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Authentication](https://doc.workday.com/extend/reference/authentication.html)
-- [Reference](https://developer.workday.com/rest-api-explorer)
-- [OpenAPI](openapi/workday-extend-rest-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/workday-extend-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-### Workday Orchestration API
+- [Workday Extend Application](https://apis.io/schemas/workday-extend/workday-extend-app/)
+- [AppConfiguration](https://apis.io/schemas/workday-extend/workday-extend-appconfiguration/)
+- [AppConfigurationUpdate](https://apis.io/schemas/workday-extend/workday-extend-appconfigurationupdate/)
+- [AppCreate](https://apis.io/schemas/workday-extend/workday-extend-appcreate/)
+- [AppDeployment](https://apis.io/schemas/workday-extend/workday-extend-appdeployment/)
+- [AppDeploymentCreate](https://apis.io/schemas/workday-extend/workday-extend-appdeploymentcreate/)
+- [AppUpdate](https://apis.io/schemas/workday-extend/workday-extend-appupdate/)
+- [AppVersion](https://apis.io/schemas/workday-extend/workday-extend-appversion/)
+- [AppVersionCreate](https://apis.io/schemas/workday-extend/workday-extend-appversioncreate/)
+- [Workday Custom Object Definition](https://apis.io/schemas/workday-extend/workday-extend-custom-object/)
+- [CustomObjectData](https://apis.io/schemas/workday-extend/workday-extend-customobjectdata/)
+- [CustomObjectDefinition](https://apis.io/schemas/workday-extend/workday-extend-customobjectdefinition/)
+- [CustomObjectDefinitionCreate](https://apis.io/schemas/workday-extend/workday-extend-customobjectdefinitioncreate/)
+- [CustomObjectDefinitionUpdate](https://apis.io/schemas/workday-extend/workday-extend-customobjectdefinitionupdate/)
+- [CustomObjectField](https://apis.io/schemas/workday-extend/workday-extend-customobjectfield/)
+- [CustomObjectFieldCreate](https://apis.io/schemas/workday-extend/workday-extend-customobjectfieldcreate/)
+- [CustomObjectInstance](https://apis.io/schemas/workday-extend/workday-extend-customobjectinstance/)
+- [ErrorResponse](https://apis.io/schemas/workday-extend/workday-extend-errorresponse/)
+- [GraphQueryRequest](https://apis.io/schemas/workday-extend/workday-extend-graphqueryrequest/)
+- [GraphQueryResponse](https://apis.io/schemas/workday-extend/workday-extend-graphqueryresponse/)
+- [GraphSchema](https://apis.io/schemas/workday-extend/workday-extend-graphschema/)
+- [Workday Orchestration](https://apis.io/schemas/workday-extend/workday-extend-orchestration/)
+- [OrchestrationCreate](https://apis.io/schemas/workday-extend/workday-extend-orchestrationcreate/)
+- [OrchestrationExecution](https://apis.io/schemas/workday-extend/workday-extend-orchestrationexecution/)
+- [OrchestrationLaunch](https://apis.io/schemas/workday-extend/workday-extend-orchestrationlaunch/)
+- …and 10 more published on APIs.io
 
-APIs for creating and managing orchestrations that automate business processes and integrate with external systems. Developers visually build orchestrations using an intuitive drag-and-drop Orchestration Builder to define flows, map data, and perform transformations.
+#### JSON Structure (3)
 
-- **Human URL:** [https://doc.workday.com/extend/orchestrations/](https://doc.workday.com/extend/orchestrations/)
-- **Base URL:** `https://api.workday.com/orchestrate/v1`
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Workday Extend App Structure](https://apis.io/json-structure/workday-extend/workday-extend-app-structure/)
+- [Workday Extend Orchestration Structure](https://apis.io/json-structure/workday-extend/workday-extend-orchestration-structure/)
+- [Workday Extend Structure](https://apis.io/json-structure/workday-extend/workday-extend-structure/)
 
-- Automation
-- Business Processes
-- Orchestrations
-- Workflows
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://doc.workday.com/extend/orchestrations/)
-- [Tutorials](https://doc.workday.com/extend/tutorials/orchestrations/)
-- [Reference](https://developer.workday.com/documentation/GUID-1293c9bb-ea02-48cd-a523-254b5060b3a6-enHYPHENus)
-- [OpenAPI](openapi/workday-extend-orchestration-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/workday-extend-orchestration.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-orchestration.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Workday Extend Context](https://apis.io/jsonld/workday-extend/workday-extend-context/)
 
-### Workday Custom Objects API
+#### Vocabulary (1)
 
-APIs for defining and managing custom objects that extend Workday's data model to meet specific business needs. As new objects and business processes are built, a public REST API is automatically created for other developers and processes to use.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://doc.workday.com/extend/custom-objects/](https://doc.workday.com/extend/custom-objects/)
-- **Base URL:** `https://api.workday.com/customObjects/v1`
+- [Workday Extend Vocabulary](https://apis.io/vocabularies/workday-extend/workday-extend-vocabulary/)
 
-#### Tags
+#### Examples (3)
 
-- Custom Fields
-- Custom Objects
-- Data Model
-- Schema
+Example requests and responses.
 
-#### Properties
+- [Workday Extend Deploy App Example](https://apis.io/examples/workday-extend/workday-extend-deploy-app-example/)
+- [Workday Extend Execute Orchestration Example](https://apis.io/examples/workday-extend/workday-extend-execute-orchestration-example/)
+- [Workday Extend List Apps Example](https://apis.io/examples/workday-extend/workday-extend-list-apps-example/)
 
-- [Documentation](https://doc.workday.com/extend/custom-objects/)
-- [Examples](https://doc.workday.com/extend/examples/custom-objects/)
-- [OpenAPI](openapi/workday-extend-custom-objects-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/workday-extend-custom-objects.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-custom-objects.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (22)
 
-### Workday Graph API
+Postman and Open Collection request collections.
 
-Graph API for querying and traversing Workday data using a graph-based approach. Provides a flexible query interface for accessing interconnected Workday business objects and their relationships across the platform.
+- [Workday Extend Workday Custom Objects App Configurations API](https://apis.io/collections/workday-extend/open-workday-extend-app-configurations-api/)
+- [Workday Extend Workday Custom Objects App Configurations App Deployments API](https://apis.io/collections/workday-extend/open-workday-extend-app-deployments-api/)
+- [Workday Extend Workday Custom Objects App Configurations App Versions API](https://apis.io/collections/workday-extend/open-workday-extend-app-versions-api/)
+- [Workday Extend Workday Custom Objects App Configurations Apps API](https://apis.io/collections/workday-extend/open-workday-extend-apps-api/)
+- [Workday Extend Workday Custom Objects App Configurations Custom Object Definitions API](https://apis.io/collections/workday-extend/open-workday-extend-custom-object-definitions-api/)
+- [Workday Extend Workday Custom Objects App Configurations Custom Object Fields API](https://apis.io/collections/workday-extend/open-workday-extend-custom-object-fields-api/)
+- [Workday Extend Workday Custom Objects App Configurations Custom Object Instances API](https://apis.io/collections/workday-extend/open-workday-extend-custom-object-instances-api/)
+- [Workday Extend Workday Custom Objects API](https://apis.io/collections/workday-extend/open-workday-extend-custom-objects/)
+- [Workday Extend Workday Graph API](https://apis.io/collections/workday-extend/open-workday-extend-graph-api/)
+- [Workday Extend Workday Custom Objects App Configurations Graph Query API](https://apis.io/collections/workday-extend/open-workday-extend-graph-query-api/)
+- [Workday Extend Workday Orchestration API](https://apis.io/collections/workday-extend/open-workday-extend-orchestration/)
+- [Workday Extend Workday Custom Objects App Configurations Orchestration Executions API](https://apis.io/collections/workday-extend/open-workday-extend-orchestration-executions-api/)
+- [Workday Extend Workday Custom Objects App Configurations Orchestration Steps API](https://apis.io/collections/workday-extend/open-workday-extend-orchestration-steps-api/)
+- [Workday Extend Workday Custom Objects App Configurations Orchestration Triggers API](https://apis.io/collections/workday-extend/open-workday-extend-orchestration-triggers-api/)
+- [Workday Extend Workday Custom Objects App Configurations Orchestrations API](https://apis.io/collections/workday-extend/open-workday-extend-orchestrations-api/)
+- [Workday Extend REST API](https://apis.io/collections/workday-extend/open-workday-extend-rest-api/)
+- [Workday Extend Workday Custom Objects App Configurations Schema Introspection API](https://apis.io/collections/workday-extend/open-workday-extend-schema-introspection-api/)
+- [Workday Extend Workday Custom Objects App Configurations WQL Query API](https://apis.io/collections/workday-extend/open-workday-extend-wql-query-api/)
+- [Workday Extend Workday Custom Objects API](https://apis.io/collections/workday-extend/postman-workday-extend-custom-objects/)
+- [Workday Extend Workday Graph API](https://apis.io/collections/workday-extend/postman-workday-extend-graph-api/)
+- [Workday Extend Workday Orchestration API](https://apis.io/collections/workday-extend/postman-workday-extend-orchestration/)
+- [Workday Extend REST API](https://apis.io/collections/workday-extend/postman-workday-extend-rest-api/)
 
-- **Human URL:** [https://developer.workday.com/graph-api-explorer](https://developer.workday.com/graph-api-explorer)
-- **Base URL:** `https://api.workday.com/`
+#### Governance rules (2)
 
-#### Tags
+Spectral rulesets for the provider's contracts.
 
-- Business Objects
-- Data Query
-- Graph API
-- Relationships
+- [Workday Extend — jsonschema rules](https://apis.io/rules/workday-extend/workday-extend-jsonschema-spectral-rules/)
+- [Workday Extend API Rules](https://apis.io/rules/workday-extend/workday-extend-rules/)
 
-#### Properties
+#### Security (3)
 
-- [Documentation](https://developer.workday.com/graph-api-explorer)
-- [Reference](https://developer.workday.com/graph-api-explorer)
-- [OpenAPI](openapi/workday-extend-graph-api-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/workday-extend-graph-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-graph-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Authentication, trust centre, and vulnerability disclosure.
 
-### Workday Orchestrate Insights API
+- [Workday Extend Authentication](https://apis.io/security/workday-extend/workday-extend-authentication/)
+- [Workday Extend Domain Security](https://apis.io/security/workday-extend/workday-extend-domain-security/)
+- [Workday Extend Trust Center](https://apis.io/security/workday-extend/workday-extend-trust-center/)
 
-API for accessing orchestration execution data and monitoring information. Provides insights into orchestration performance, run history, and operational metrics for troubleshooting and optimization.
+#### OAuth scopes (1)
 
-- **Human URL:** [https://api.workday.com/orchestrate/insights](https://api.workday.com/orchestrate/insights)
-- **Base URL:** `https://api.workday.com/orchestrate/insights`
+The permissions the API asks for.
 
-#### Tags
+- [Workday Extend Scopes](https://apis.io/scopes/workday-extend/workday-extend-scopes/)
 
-- Analytics
-- Insights
-- Monitoring
-- Orchestrations
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Documentation](https://developer.workday.com/documentation/GUID-1293c9bb-ea02-48cd-a523-254b5060b3a6-enHYPHENus)
-- [Postman Collection](collections/workday-extend-custom-objects.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-custom-objects.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/workday-extend-graph-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-graph-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/workday-extend-orchestration.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-orchestration.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/workday-extend-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Workday Extend Plans Pricing](https://apis.io/plans/workday-extend/workday-extend-plans-pricing/)
 
-### Workday Illuminate AI API
+#### Rate limits (1)
 
-AI-powered APIs within Workday Illuminate that provide skills and sentiment analysis, document intelligence, natural language WQL queries, and machine learning forecasting capabilities. Enables developers to build intelligent Extend applications leveraging Workday AI services.
+Published request limits.
 
-- **Human URL:** [https://www.workday.com/en-us/products/platform-product-extensions/app-development.html](https://www.workday.com/en-us/products/platform-product-extensions/app-development.html)
-- **Base URL:** `https://api.workday.com/`
+- [Workday Extend Rate Limits](https://apis.io/rate-limits/workday-extend/workday-extend-rate-limits/)
 
-#### Tags
+#### FinOps (1)
 
-- Artificial Intelligence
-- Document Intelligence
-- Machine Learning
-- Natural Language Processing
+What the API costs to run, by operation.
 
-#### Properties
+- [Workday Extend Finops](https://apis.io/finops/workday-extend/workday-extend-finops/)
 
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.workday.com/en-us/products/platform-product-extensions/app-development.html)
 - [Documentation](https://developer.workday.com/documentation)
-- [Postman Collection](collections/workday-extend-custom-objects.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-custom-objects.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/workday-extend-graph-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-graph-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/workday-extend-orchestration.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-orchestration.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/workday-extend-rest-api.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/workday-extend-rest-api.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [Getting Started](https://doc.workday.com/extend/getting-started/)
-- [Portal](https://developer.workday.com/)
-- [Documentation](https://developer.workday.com/documentation)
-- [Reference](https://developer.workday.com/documentation/GUID-04def314-83a7-4edf-b84c-c0a5f005b23c-enHYPHENus)
-- [API Reference](https://doc.workday.com/extend/reference/)
-- [SDK](https://doc.workday.com/extend/sdk/)
-- [Code  Samples](https://github.com/Workday/extend-js-example)
-- [Community](https://forum.developer.workday.com)
+- [Getting started](https://doc.workday.com/extend/getting-started/)
+- [API reference](https://doc.workday.com/extend/reference/)
 - [Support](https://support.developer.workday.com/s/)
 - [Changelog](https://doc.workday.com/extend/release-notes/)
-- [Status Page](https://status.workday.com/)
-- [Terms of Service](https://www.workday.com/en-us/legal.html)
-- [Privacy Policy](https://www.workday.com/en-us/privacy.html)
-- [Authentication](https://doc.workday.com/extend/authentication/)
-- [Rate Limits](https://doc.workday.com/extend/rate-limits/)
 - [Blog](https://blog.workday.com/en-us/introducing-workday-build-developer-platform-build-future-work-ai.html)
-- [Website](https://www.workday.com/en-us/products/platform-product-extensions/app-development.html)
-- [Login](https://developer.workday.com/login)
-- [Console](https://developer.workday.com/about)
-- [GitHub Organization](https://github.com/Workday)
-- [Marketplace](https://marketplace.workday.com/en-US/home)
-- [Developer  Tools](https://api.developer.workday.com/devtools)
-- [Partners](https://www.workday.com/en-us/company/partners/software-partners.html)
-- [Spectral  Rules](rules/workday-extend-rules.yml)
-- [JSON-LD](json-ld/workday-extend-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [JSON Schema](json-schema/workday-extend-app-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/workday-extend-orchestration-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/workday-extend-custom-object-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Vocabulary](vocabulary/workday-extend-vocabulary.yml)
+- [Terms of service](https://www.workday.com/en-us/legal.html)
+- [Privacy policy](https://www.workday.com/en-us/privacy.html)
+- [GitHub](https://github.com/Workday)
+- [Status](https://status.workday.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 46.5** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.6 |
+| Contract quality | 61.1 |
+| Contract governance | 27.3 |
+| Operational transparency | 18.4 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 40.8 |
+
+**Agent readiness 30.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 39.2** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/workday-extend/](https://apis.io/providers/workday-extend/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Workday Extend: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/workday-extend/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
